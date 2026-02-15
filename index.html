@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For My Mom ❤️</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #ff758c, #ff7eb3);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .main {
+            text-align: center;
+            background: white;
+            padding: 70px;
+            border-radius: 35px;
+            width: 90%;
+            max-width: 800px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.3);
+            animation: fadeIn 2s ease;
+        }
+
+        h1 {
+            font-size: 60px;
+            color: #e91e63;
+            margin-bottom: 20px;
+        }
+
+        .subtitle {
+            font-size: 26px;
+            color: #444;
+            margin-bottom: 35px;
+        }
+
+        .message {
+            font-size: 22px;
+            line-height: 1.9;
+            color: #555;
+        }
+
+        .heart {
+            font-size: 70px;
+            margin: 30px 0;
+            animation: pulse 1.5s infinite;
+        }
+
+        button {
+            padding: 18px 35px;
+            font-size: 20px;
+            border: none;
+            border-radius: 40px;
+            background: #e91e63;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #c2185b;
+            transform: scale(1.08);
+        }
+
+        #secret {
+            margin-top: 25px;
+            font-size: 24px;
+            color: #d81b60;
+            font-weight: bold;
+            display: none;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.25); }
+            100% { transform: scale(1); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="main">
+    <h1>Dear Mom 💖</h1>
+
+    <div class="subtitle">
+        You are my real-life superhero.
+    </div>
+
+    <div class="message">
+        Thank you for your love.<br>
+        Thank you for your strength.<br>
+        Thank you for always protecting me.<br><br>
+        I might joke around sometimes…<br>
+        But I know everything I am is because of you.<br><br>
+        You are my inspiration.<br>
+        You are my home.
+    </div>
+
+    <div class="heart">❤️</div>
+
+    <button onclick="showSecret()">Click Here ❤️</button>
+
+    <div id="secret">
+        I promise I will make you proud one day.
+    </div>
+</div>
+
+<script>
+function showSecret() {
+    document.getElementById("secret").style.display = "block";
+}
+</script>
+
+</body>
+</html>
